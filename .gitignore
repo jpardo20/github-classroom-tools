@@ -1,0 +1,5 @@
+*.out
+*.log
+*.sql
+__pycache__/
+*.pyc
