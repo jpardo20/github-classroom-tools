@@ -7,34 +7,46 @@ Eines i scripts per automatitzar tasques docents relacionades amb:
 - Correcció d'activitats
 - Exportació SQL
 - Gestió massiva de repositoris
-- Automatització de processos DAM
+- Automatització de processos docents (DAM, DAW i SMX)
 
-Aquest repositori conté eines pensades especialment per professorat de cicles formatius d'informàtica (DAM, DAW, ASIX).
+Aquest repositori conté eines pensades especialment per al professorat de cicles formatius d'informàtica (DAM, DAW i SMX).
 
 ---
 
-# Contingut
+## Casos d'ús
 
-## GitHub Classroom
+Aquestes eines s'han utilitzat per:
+
+- Actualitzar fitxers README de desenes de repositoris d'alumnes.
+- Desplegar scripts comuns a activitats de GitHub Classroom.
+- Automatitzar exports SQL per a pràctiques de Bases de Dades.
+- Validar estructures de projectes i lliuraments.
+- Reduir tasques manuals repetitives en la gestió docent.
+
+---
+
+## Contingut
+
+### GitHub Classroom
 
 Scripts per:
-- actualització massiva de fitxers
-- sincronització de repositoris
-- desplegament automàtic de scripts
-- gestió de repositoris d'alumnes
-- automatització de tasques repetitives
 
-### Scripts disponibles
+- Actualització massiva de fitxers.
+- Sincronització de repositoris.
+- Desplegament automàtic de scripts.
+- Gestió de repositoris d'alumnes.
+- Automatització de tasques repetitives.
 
-| Script | Descripció |
-|---|---|
-| `update_export_def.sh` | Actualitza massivament el fitxer `export.sh` als repositoris dels alumnes |
-| `update_readme.sh` | Actualitza massivament fitxers README |
-| `bulk_clone.sh` | Clonació massiva de repositoris GitHub Classroom |
+#### Scripts disponibles
 
----
+| Script | Descripció | Estat |
+|---|---|---|
+| `update_export_fitxer.sh` | Actualitza massivament un fitxer als repositoris dels alumnes | Funcional |
+| `update_readme.sh` | Actualitza massivament fitxers README | Prototip |
+| `update_repos.sh` | Actualitza repositoris locals d’alumnes | Prototip |
+| `export_def.sh` | Plantilla d’exportació SQL amb Docker i MySQL/MariaDB | Funcional |
 
-## SQL
+### SQL
 
 Scripts i plantilles per:
 - exports automàtics
@@ -42,9 +54,7 @@ Scripts i plantilles per:
 - dumps
 - automatització MariaDB/MySQL
 
----
-
-## Python
+### Python
 
 Eines per:
 - correcció automàtica
@@ -54,17 +64,17 @@ Eines per:
 
 ---
 
-# Objectius del repositori
+## Objectius del repositori
 
-- reduir tasques manuals repetitives
-- facilitar la gestió de GitHub Classroom
-- millorar la reutilització d'eines docents
-- crear tooling reutilitzable per cursos futurs
-- compartir bones pràctiques d'automatització
+- Reduir tasques manuals repetitives.
+- Facilitar la gestió de GitHub Classroom.
+- Millorar la reutilització d'eines docents.
+- Crear eines reutilitzables per a cursos futurs.
+- Compartir bones pràctiques d'automatització educativa.
 
 ---
 
-# Tecnologies utilitzades
+## Tecnologies utilitzades
 
 - Bash
 - Git
@@ -75,6 +85,12 @@ Eines per:
 
 ---
 
-# Llicència
+## Estat del projecte
 
-Repositori d'ús docent i educatiu.
+Projecte docent actiu i en evolució, utilitzat per automatitzar tasques relacionades amb GitHub Classroom, correcció d'activitats i gestió de repositoris en cicles formatius d'informàtica.
+
+---
+
+## Llicència
+
+Aquest repositori es publica amb finalitats docents i educatives. El codi i les idees poden reutilitzar-se lliurement citant-ne l'origen i mantenint la mateixa finalitat educativa.
